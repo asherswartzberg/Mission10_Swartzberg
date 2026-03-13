@@ -1,0 +1,6 @@
+@Mission10_Swartzberg_HostAddress = http://localhost:5239
+
+GET {{Mission10_Swartzberg_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

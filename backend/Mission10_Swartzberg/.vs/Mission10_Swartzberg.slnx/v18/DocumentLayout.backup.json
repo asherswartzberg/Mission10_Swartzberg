@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\agswa\\source\\repos\\Mission10_Swartzberg\\backend\\Mission10_Swartzberg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AE0D1B6-7E4B-7348-BE0B-3D58F6DDE315}|Mission10_Swartzberg\\Mission10_Swartzberg.csproj|c:\\users\\agswa\\source\\repos\\mission10_swartzberg\\backend\\mission10_swartzberg\\mission10_swartzberg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AE0D1B6-7E4B-7348-BE0B-3D58F6DDE315}|Mission10_Swartzberg\\Mission10_Swartzberg.csproj|solutionrelative:mission10_swartzberg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\agswa\\source\\repos\\Mission10_Swartzberg\\backend\\Mission10_Swartzberg\\Mission10_Swartzberg\\Program.cs",
+              "RelativeDocumentMoniker": "Mission10_Swartzberg\\Program.cs",
+              "ToolTip": "C:\\Users\\agswa\\source\\repos\\Mission10_Swartzberg\\backend\\Mission10_Swartzberg\\Mission10_Swartzberg\\Program.cs",
+              "RelativeToolTip": "Mission10_Swartzberg\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:28:59.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
